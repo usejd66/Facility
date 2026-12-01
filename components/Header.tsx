@@ -1,5 +1,4 @@
 "use client";
-import Image from "next/image";
 import clsx from "clsx";
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
@@ -61,8 +60,8 @@ export default function Header({ locale }: { locale: Locale }) {
             scrolled || open ? "border border-ink/[0.06] bg-white/85 shadow-[0_8px_30px_rgba(8,19,31,0.08)] backdrop-blur-xl" : "border border-transparent",
           )}
         >
-          <a href={home} aria-label="Rambo Facility Management" className="shrink-0">
-            <Image src="/rambo-logo-dark.png" alt="Rambo Facility Management" width={1999} height={533} priority sizes="(min-width: 768px) 170px, 140px" className="h-9 w-auto md:h-11" />
+          <a href={home} aria-label="Facility Premium" className="shrink-0">
+            <span className="text-2xl font-extrabold tracking-tight text-ink md:text-[28px]">Facility <span className="text-gold">Premium</span></span>
           </a>
 
           <nav className="hidden items-center gap-9 text-[17px] font-semibold xl:flex">

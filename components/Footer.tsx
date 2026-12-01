@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { Mail, MapPin, Phone } from "lucide-react";
 import { site } from "@/lib/data";
 import { messages, type Locale } from "@/lib/i18n";
@@ -34,8 +33,8 @@ export default function Footer({ locale }: { locale: Locale }) {
       <div>
         <div className="mx-auto grid max-w-[1240px] grid-cols-2 gap-x-6 gap-y-10 px-7 pb-6 pt-12 md:px-10 md:pt-14 lg:grid-cols-[1.1fr_0.9fr_0.9fr_1.3fr] lg:gap-8">
           <div className="col-span-2 self-start lg:col-span-1">
-            <a href={home} aria-label="Rambo Facility Management" className="inline-block">
-              <Image src="/rambo-logo.png" alt="Rambo Facility Management" width={1999} height={533} sizes="(min-width: 768px) 150px, 135px" className="h-9 w-auto md:h-10" />
+            <a href={home} aria-label="Facility Premium" className="inline-block">
+              <span className="text-2xl font-extrabold tracking-tight text-cream md:text-[26px]">Facility <span className="text-gold-light">Premium</span></span>
             </a>
             {site.social.instagram && (
               <a
